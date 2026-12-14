@@ -1,4 +1,4 @@
-# ComfyUI\_ExtraModels · 接线图册
+# ExtraModels · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-02.md)　·　[下一页](ports-04.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `PixArtT5TextEncode`　·　菜单 `ExtraModels/PixArt`
 
-```mermaid
-flowchart LR
-    N["PixArt T5 Text Encode  Reference"]
-    A["T5<br/>text · STRING"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PixArt T5 Text Encode (Reference) · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -43,15 +35,7 @@ flowchart LR
 
 工作流标识 `EmptySanaLatentImage`　·　菜单 `ExtraModels/Sana`
 
-```mermaid
-flowchart LR
-    N["Empty Sana Latent Image"]
-    A["batch_size · INT<br/>height · INT<br/>width · INT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Empty Sana Latent Image · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -66,15 +50,7 @@ flowchart LR
 
 工作流标识 `SanaCheckpointLoader`　·　菜单 `ExtraModels/Sana`
 
-```mermaid
-flowchart LR
-    N["Sana Checkpoint Loader"]
-    A["ckpt_name · COMBO<br/>model · COMBO"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Sana Checkpoint Loader · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -88,15 +64,7 @@ flowchart LR
 
 工作流标识 `SanaResolutionCond`　·　菜单 `ExtraModels/Sana`
 
-```mermaid
-flowchart LR
-    N["Sana Resolution Conditioning"]
-    A["cond · CONDITIONING<br/>height · INT<br/>width · INT"] -->|必填| N
-    N -->|输出| Z["cond · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Sana Resolution Conditioning · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -111,15 +79,7 @@ flowchart LR
 
 工作流标识 `SanaResolutionSelect`　·　菜单 `ExtraModels/Sana`
 
-```mermaid
-flowchart LR
-    N["Sana Resolution Select"]
-    A["model · COMBO<br/>ratio · COMBO"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Sana Resolution Select · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -134,15 +94,7 @@ flowchart LR
 
 工作流标识 `SanaTextEncode`　·　菜单 `ExtraModels/Sana`
 
-```mermaid
-flowchart LR
-    N["Sana Text Encode"]
-    A["GEMMA<br/>text · STRING"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Sana Text Encode · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -156,15 +108,7 @@ flowchart LR
 
 工作流标识 `T5TextEncode`　·　菜单 `ExtraModels/T5`
 
-```mermaid
-flowchart LR
-    N["T5 Text Encode"]
-    A["T5<br/>text · STRING"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![T5 Text Encode · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -178,15 +122,7 @@ flowchart LR
 
 工作流标识 `T5v11Loader`　·　菜单 `ExtraModels/T5`
 
-```mermaid
-flowchart LR
-    N["T5v1.1 Loader"]
-    A["device · COMBO<br/>dtype · COMBO<br/>path_type · COMBO<br/>t5v11_name · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["T5"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![T5v1.1 Loader · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -203,15 +139,7 @@ flowchart LR
 
 工作流标识 `OverrideCLIPDevice`　·　菜单 `ExtraModels/other`
 
-```mermaid
-flowchart LR
-    N["Force/Set CLIP Device"]
-    A["clip · CLIP<br/>device · COMBO"] -->|必填| N
-    N -->|输出| Z["CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Force/Set CLIP Device · 接线图](art/node-029.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -225,15 +153,7 @@ flowchart LR
 
 工作流标识 `OverrideVAEDevice`　·　菜单 `ExtraModels/other`
 
-```mermaid
-flowchart LR
-    N["Force/Set VAE Device"]
-    A["device · COMBO<br/>vae · VAE"] -->|必填| N
-    N -->|输出| Z["VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Force/Set VAE Device · 接线图](art/node-030.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

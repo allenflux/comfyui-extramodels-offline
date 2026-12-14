@@ -1,4 +1,4 @@
-# ComfyUI\_ExtraModels · 接线图册
+# ExtraModels · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `HYDiTTextEncoderLoader`　·　菜单 `ExtraModels/HunyuanDiT`
 
-```mermaid
-flowchart LR
-    N["Hunyuan DiT Text Encoder Loader"]
-    A["clip_name · COMBO<br/>device · COMBO<br/>dtype · COMBO<br/>mt5_name · COMBO"] -->|必填| N
-    N -->|输出| Z["CLIP<br/>T5"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Hunyuan DiT Text Encoder Loader · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -46,15 +38,7 @@ flowchart LR
 
 工作流标识 `MiaoBiDiffusersLoader`　·　菜单 `ExtraModels/MiaoBi`
 
-```mermaid
-flowchart LR
-    N["MiaoBi Checkpoint Loader (Diffusers)"]
-    A["model_path · COMBO"] -->|必填| N
-    N -->|输出| Z["MODEL<br/>CLIP<br/>VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiaoBi Checkpoint Loader (Diffusers) · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -69,15 +53,7 @@ flowchart LR
 
 工作流标识 `MiaoBiCLIPLoader`　·　菜单 `ExtraModels/MiaoBi`
 
-```mermaid
-flowchart LR
-    N["MiaoBi CLIP Loader"]
-    A["clip_name · COMBO"] -->|必填| N
-    N -->|输出| Z["CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiaoBi CLIP Loader · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -90,15 +66,7 @@ flowchart LR
 
 工作流标识 `PixArtCheckpointLoader`　·　菜单 `ExtraModels/PixArt`
 
-```mermaid
-flowchart LR
-    N["PixArt Checkpoint Loader"]
-    A["ckpt_name · COMBO<br/>model · COMBO"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PixArt Checkpoint Loader · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -112,15 +80,7 @@ flowchart LR
 
 工作流标识 `PixArtCheckpointLoaderSimple`　·　菜单 `ExtraModels/PixArt`
 
-```mermaid
-flowchart LR
-    N["PixArt Checkpoint Loader (auto)"]
-    A["ckpt_name · COMBO"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PixArt Checkpoint Loader (auto) · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -133,15 +93,7 @@ flowchart LR
 
 工作流标识 `PixArtControlNetCond`　·　菜单 `ExtraModels/PixArt`
 
-```mermaid
-flowchart LR
-    N["PixArt ControlNet Conditioning"]
-    A["cond · CONDITIONING<br/>latent · LATENT"] -->|必填| N
-    N -->|输出| Z["cond · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PixArt ControlNet Conditioning · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -155,15 +107,7 @@ flowchart LR
 
 工作流标识 `PixArtLoraLoader`　·　菜单 `ExtraModels/PixArt`
 
-```mermaid
-flowchart LR
-    N["PixArt Load LoRA"]
-    A["lora_name · COMBO<br/>model · MODEL<br/>strength · FLOAT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PixArt Load LoRA · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -178,15 +122,7 @@ flowchart LR
 
 工作流标识 `PixArtResolutionCond`　·　菜单 `ExtraModels/PixArt`
 
-```mermaid
-flowchart LR
-    N["PixArt Resolution Conditioning"]
-    A["cond · CONDITIONING<br/>height · INT<br/>width · INT"] -->|必填| N
-    N -->|输出| Z["cond · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PixArt Resolution Conditioning · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -201,15 +137,7 @@ flowchart LR
 
 工作流标识 `PixArtResolutionSelect`　·　菜单 `ExtraModels/PixArt`
 
-```mermaid
-flowchart LR
-    N["PixArt Resolution Select"]
-    A["model · COMBO<br/>ratio · COMBO"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PixArt Resolution Select · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -224,15 +152,7 @@ flowchart LR
 
 工作流标识 `PixArtT5FromSD3CLIP`　·　菜单 `ExtraModels/PixArt`
 
-```mermaid
-flowchart LR
-    N["PixArt T5 from SD3 CLIP"]
-    A["padding · INT<br/>sd3_clip · CLIP"] -->|必填| N
-    N -->|输出| Z["t5 · CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![PixArt T5 from SD3 CLIP · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

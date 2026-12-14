@@ -1,4 +1,4 @@
-# ComfyUI\_ExtraModels · 接线图册
+# ExtraModels · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `ExtraVAELoader`　·　菜单 `ExtraModels`
 
-```mermaid
-flowchart LR
-    N["ExtraVAELoader"]
-    A["dtype · COMBO<br/>vae_name · COMBO<br/>vae_type · COMBO"] -->|必填| N
-    N -->|输出| Z["VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ExtraVAELoader · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `DitCheckpointLoader`　·　菜单 `ExtraModels/DiT`
 
-```mermaid
-flowchart LR
-    N["DitCheckpointLoader"]
-    A["ckpt_name · COMBO<br/>image_size · COMBO<br/>model · COMBO"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![DitCheckpointLoader · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -67,15 +51,7 @@ flowchart LR
 
 工作流标识 `DiTCondLabelEmpty`　·　菜单 `ExtraModels/DiT`
 
-```mermaid
-flowchart LR
-    N["DiTCondLabelEmpty"]
-    A["model · MODEL"] -->|必填| N
-    N -->|输出| Z["empty · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![DiTCondLabelEmpty · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -88,15 +64,7 @@ flowchart LR
 
 工作流标识 `DiTCondLabelSelect`　·　菜单 `ExtraModels/DiT`
 
-```mermaid
-flowchart LR
-    N["DiTCondLabelSelect"]
-    A["label_name · COMBO<br/>model · MODEL"] -->|必填| N
-    N -->|输出| Z["class · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![DiTCondLabelSelect · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -110,15 +78,7 @@ flowchart LR
 
 工作流标识 `GemmaLoader`　·　菜单 `ExtraModels/Gemma`
 
-```mermaid
-flowchart LR
-    N["Gemma Loader"]
-    A["device · COMBO<br/>dtype · COMBO<br/>model_name · COMBO"] -->|必填| N
-    N -->|输出| Z["GEMMA"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Gemma Loader · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -133,15 +93,7 @@ flowchart LR
 
 工作流标识 `GemmaTextEncode`　·　菜单 `ExtraModels/Gemma`
 
-```mermaid
-flowchart LR
-    N["Gemma Text Encode"]
-    A["GEMMA<br/>text · STRING"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Gemma Text Encode · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -155,15 +107,7 @@ flowchart LR
 
 工作流标识 `HYDiTCheckpointLoader`　·　菜单 `ExtraModels/HunyuanDiT`
 
-```mermaid
-flowchart LR
-    N["Hunyuan DiT Checkpoint Loader"]
-    A["ckpt_name · COMBO<br/>model · COMBO"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Hunyuan DiT Checkpoint Loader · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -177,15 +121,7 @@ flowchart LR
 
 工作流标识 `HYDiTSrcSizeCond`　·　菜单 `ExtraModels/HunyuanDiT`
 
-```mermaid
-flowchart LR
-    N["Hunyuan DiT Size Conditioning (advanced)"]
-    A["cond · CONDITIONING<br/>height · INT<br/>width · INT"] -->|必填| N
-    N -->|输出| Z["cond · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Hunyuan DiT Size Conditioning (advanced) · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -200,15 +136,7 @@ flowchart LR
 
 工作流标识 `HYDiTTextEncode`　·　菜单 `ExtraModels/HunyuanDiT`
 
-```mermaid
-flowchart LR
-    N["Hunyuan DiT Text Encode"]
-    A["CLIP<br/>T5<br/>text · STRING<br/>text_t5 · STRING"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Hunyuan DiT Text Encode · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -224,15 +152,7 @@ flowchart LR
 
 工作流标识 `HYDiTTextEncodeSimple`　·　菜单 `ExtraModels/HunyuanDiT`
 
-```mermaid
-flowchart LR
-    N["Hunyuan DiT Text Encode (simple)"]
-    A["CLIP<br/>T5<br/>text · STRING"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Hunyuan DiT Text Encode (simple) · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

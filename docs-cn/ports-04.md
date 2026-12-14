@@ -1,4 +1,4 @@
-# ComfyUI\_ExtraModels · 接线图册
+# ExtraModels · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-03.md)
 
@@ -12,15 +12,7 @@
 
 工作流标识 `EmptyDCAELatentImage`　·　菜单 `latent`
 
-```mermaid
-flowchart LR
-    N["Empty DCAE Latent Image"]
-    A["batch_size · INT<br/>height · INT<br/>width · INT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Empty DCAE Latent Image · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
